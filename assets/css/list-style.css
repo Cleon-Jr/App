@@ -1,0 +1,87 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    font-family: Tahoma;
+    color: #152434;
+    /* height: 100vh;     */
+    background-color: #ebebeb;
+}
+
+.navbar-light{
+    background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(255, 255, 255, 1));
+    box-shadow: 1px 2px 4px #aca7a7;
+}
+.navbar .navbar-brand{
+    padding: 0px;
+    margin: 0px;
+}
+.navbar .navbar-brand .img-fluid{
+    width: 45px;    
+}
+.navbar h5{
+    border-right: 1px solid #aca7a7;
+    padding: 5px;
+}
+.navbar .btn{
+    background: none;
+    border: none;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+.navbar .btn img{
+    width: 30px;
+}
+.navbar #btnAdd{
+    margin-right: 0px;
+}
+.navbar .btn:hover{
+    background: #fff;
+}
+
+.card{
+    width: 500px;
+    border-radius: 25px;
+    top: 40px;    
+}
+.card .card-body{
+    padding: 10px;
+}
+.card .img-thumbnail{
+    width: 100px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 3px #aca7a7;    
+}
+.card span{
+    margin-top: 3px;
+}
+.card h4 #title{
+    color: #3094b3;    
+}
+.card h4 a #numberContact{
+    font-size: 20px;    
+}
+.card p{
+    font-size: 14px;
+    text-indent: 30px;
+    text-align: justify;
+    margin-top: 10px;
+}
+
+
+
+
+
+@media (max-width: 500px){
+    .container-fluid{
+        padding: 0px;
+    }    
+    .card{
+        top: 40px;
+        width: 100%;        
+        margin: 0px;
+        padding: 0px;
+    }
+}

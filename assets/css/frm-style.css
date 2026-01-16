@@ -1,0 +1,81 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    font-family: Tahoma;
+    color: #152434;
+    /* height: 100vh;     */
+    background-color: #ebebeb;
+}
+
+.navbar-light{
+    background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(255, 255, 255, 1));
+    box-shadow: 1px 2px 4px #aca7a7;
+}
+.navbar .navbar-brand{
+    padding: 0px;
+    margin: 0px;
+}
+.navbar h5{
+    border-right: 1px solid #aca7a7;
+    padding: 5px;
+}
+.navbar .btn{
+    background: none;
+    border: none;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+.navbar .btn img{
+    width: 30px;
+}
+.navbar .btn:hover{
+    background: #fff;
+}
+
+#frm{
+    position: relative;   
+    width: 500px;    
+    top: 50px;
+    border-radius: 25px;
+    border: 2px solid #fff;    
+    padding: 10px 5px;
+    color: #152434;
+}
+#frm input, #frm select, #frm textarea{
+    border: none;    
+}
+#frm input:focus, #frm select:focus, #frm textarea:focus{
+    box-shadow: none;
+}
+#frm a{
+    font-size: 14px;
+    text-align: right;    
+}
+#frm span{
+    font-size: 12px;
+}
+#frm input::placeholder, #frm textarea::placeholder{
+    font-size: 14px;
+}
+#frm .btn-success{
+    width: 100px;
+    margin-left: 5px;
+}
+
+
+
+
+
+@media (max-width: 500px){
+    
+
+    .container-fluid #frm{
+        width: 100%;
+        margin: 5px;
+    }
+    
+    
+}
